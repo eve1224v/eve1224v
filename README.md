@@ -9,9 +9,9 @@
 
   <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;">
     <li>2023.3~ 광운대학교 소프트웨어학부</li>
-    <li>2024.3~2024.12 9oormthonUNIV 3기 미르미</li>
-    <li>2025.3~2025.12 멋쟁이사자처럼 13기 아기사자 FE</li>
-    <li>2026.3~2026.12 멋쟁이사자처럼 14기 운영진 FE</li>
+    <li>2024.09~2025.01 9oormthonUNIV 3기 미르미</li>
+    <li>2025.03~2025.12 멋쟁이사자처럼 13기 아기사자 FE</li>
+    <li>2026.03~2026.12 멋쟁이사자처럼 14기 운영진 FE</li>
   </div>
 </div>
 
